@@ -50,13 +50,7 @@ I think real connections go much far than just code lines. Let's connect?
 
 ## 💭 Dev Quote
 
-+----------------------------+
-|Don't forget how to code.   |
-|AI won't build illegal apps.|
-| You will bro ;)            |
-+----------------------------+
-  /
- /
+<img width="2359" height="432" alt="image" src="https://github.com/user-attachments/assets/8e3a35c1-8902-48bb-bcd1-936f0c87d4a2" />
 
   ## 💰 You can help me by Donating
   [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/DaviSchulze) ![Ko--Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)
